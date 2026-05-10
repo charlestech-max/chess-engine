@@ -194,4 +194,4 @@ class GUI:
                 self.terminate()  # terminate if the KEYUP event was for the Esc key
             pygame.event.post(event)  # put the other KEYUP event objects back
 
-        return False
+        return False
